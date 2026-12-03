@@ -3,4 +3,4 @@ name = "SigmaOS-wiki-extra"
 tier = 4
 description = "Supplementary wiki content"
 contracts = ['wiki-extra-indexer', 'cross-ref-engine', 'doc-search-shim']
-upstream_inspirations = ['https://github.com/omacom/omarchy']
+upstream_inspirations = ['https://github.com/AaryanSinghChauhan09/sigmaos']

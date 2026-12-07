@@ -10,7 +10,11 @@ pub struct WikiIndex {
 }
 
 impl WikiIndex {
-    pub fn new() -> Self { Self { articles: Vec::new() } }
+    pub fn new() -> Self {
+        Self {
+            articles: Vec::new(),
+        }
+    }
     pub fn index_article(&mut self, title: &str, tags: &[&str]) {
         self.articles.push(WikiArticle {
             title: title.into(),
@@ -18,7 +22,10 @@ impl WikiIndex {
         });
     }
     pub fn search_by_tag(&self, tag: &str) -> Vec<&WikiArticle> {
-        self.articles.iter().filter(|a| a.tags.iter().any(|t| t == tag)).collect()
+        self.articles
+            .iter()
+            .filter(|a| a.tags.iter().any(|t| t == tag))
+            .collect()
     }
 }
 

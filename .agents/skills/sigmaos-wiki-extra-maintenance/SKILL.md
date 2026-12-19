@@ -1,6 +1,6 @@
 ---
 name: sigmaos-wiki-extra-maintenance
-description: Maintain SigmaOS-wiki-extra (system): Supplementary wiki content
+description: "Maintain SigmaOS-wiki-extra (system): Supplementary wiki content"
 ---
 
 # SigmaOS-wiki-extra Maintenance & Parity Skill
